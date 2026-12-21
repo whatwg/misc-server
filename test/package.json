@@ -1,9 +1,10 @@
 {
+  "type": "module",
   "private": true,
   "dependencies": {
     "mocha": "^11.0.1"
   },
   "scripts": {
-    "test": "mocha --timeout=10000 --retries=3 *.mjs"
+    "test": "mocha --timeout=10000 --retries=3 *.js"
   }
 }
